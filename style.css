@@ -1,1 +1,49 @@
 *{box-sizing:border-box} [hidden]{display:none!important} body{margin:0;background:radial-gradient(ellipse at 50% 25%,#294a38,#101f19 75%);color:#f6e9cf;font-family:Georgia,serif;min-height:100svh;text-align:center} main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:70px 20px 35px} section{width:min(100%,650px);animation:appear .8s ease} h1{font-size:clamp(36px,8vw,66px);font-weight:400;line-height:1.1;margin:18px 0} p{line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere} .eyebrow{font:11px Arial,sans-serif;letter-spacing:3px;color:#dfc18b} button{font:inherit;cursor:pointer;color:#f9e8c7;background:#79343e;border:1px solid #c6a56c;border-radius:5px;padding:13px 22px;min-height:44px} button:focus-visible{outline:3px solid #fff} button:disabled{cursor:default;opacity:.38} .seal{margin:auto;width:85px;height:85px;border:1px solid #c7a66b;border-radius:50%;display:grid;place-items:center;font-size:44px;background:#79343e;box-shadow:0 0 45px #d4ad6940}.music{position:fixed;right:16px;top:16px;z-index:4;border-radius:50%;width:48px;padding:0}.tree{width:min(250px,60vw);margin:auto;filter:drop-shadow(0 0 18px #e5c58444)}.tree circle{animation:twinkle 2s infinite alternate}.tree circle:nth-child(even){animation-delay:1s}#gifts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:12px auto 25px}.gift{width:85px;height:85px;padding:0;position:relative;background:linear-gradient(90deg,transparent 42%,#d7b77b 42% 58%,transparent 58%),#79343e;box-shadow:0 8px 20px #0004}.gift:nth-child(even){background:linear-gradient(90deg,transparent 42%,#d7b77b 42% 58%,transparent 58%),#42634e}.gift span{display:block;background:#152b23cc;padding:4px;font-size:12px}.gift.done{opacity:.65}dialog{width:min(92vw,480px);max-height:90svh;overflow:auto;background:#f4e8d1;color:#492f2a;border:1px solid #c6a56c;border-radius:12px;padding:36px 22px;text-align:center}dialog::backdrop{background:#07150edb;backdrop-filter:blur(5px)}dialog .eyebrow{color:#795b35}#close{position:absolute;right:8px;top:8px;background:transparent;color:#492f2a;border:0;font-size:24px;padding:4px 12px}.package{display:block;position:relative;width:155px;height:130px;margin:45px auto 25px;background:#79343e;border:0;border-radius:3px;padding:0;transition:background .5s}.lid{position:absolute;left:-7px;right:-7px;top:-12px;height:28px;background:#a34c53;transition:transform .6s}.ribbon{position:absolute;left:43%;width:14%;height:100%;top:0;background:#d7b77b;transition:opacity .5s}.bow{position:absolute;left:0;right:0;top:-68px;font:bold 76px Georgia;color:#d7b77b;transition:transform .5s,opacity .5s}.package.s1 .bow,.package.s2 .bow{transform:translateY(-35px) rotate(30deg);opacity:0}.package.s2{background:#bd9665}.package.s2 .ribbon{opacity:0}.package.s2 .lid{background:#d5b68b}.package.open .lid{transform:translate(45px,-100px) rotate(25deg);opacity:0}#letter{animation:appear .7s ease}#photo{max-width:100%;max-height:230px;border:6px solid white}#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}.flake{position:absolute;top:-15px;color:#fff;animation:fall linear infinite;opacity:.6}@keyframes fall{to{transform:translate(40px,110vh)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes twinkle{to{opacity:.25}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* FOTOGRAFÍA DEL MENSAJE FINAL */
+
+#fotoFinal {
+    display: block;
+    width: 85%;
+    max-width: 320px;
+    height: auto;
+    margin: 25px auto;
+    border: 2px solid #e5c584;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+#ending:not([hidden]) #fotoFinal {
+    animation: aparecerFinal 2s ease both;
+}
+
+#ending {
+    padding-bottom: 30px;
+}
+
+#last {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    line-height: 1.7;
+}
+
+@keyframes aparecerFinal {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 600px) {
+    #fotoFinal {
+        width: 85%;
+        max-width: 280px;
+    }
+}
