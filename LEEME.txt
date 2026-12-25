@@ -1,0 +1,7 @@
+1. Edita textos.js con Bloc de notas o VS Code. Cambia lo que está entre comillas.
+2. Añade tu MP3 autorizado a music/cancion.mp3.
+3. Opcional: crea images y coloca fotos allí. En textos.js escribe imagen:'images/foto1.jpg'.
+4. Abre index.html para probar.
+5. Sube el contenido de esta carpeta a la raíz de un repositorio público de GitHub.
+6. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+Los regalos se reinician al recargar. La música requiere interacción. No publiques contenido privado en un repositorio público.
