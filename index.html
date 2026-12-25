@@ -1,38 +1,29 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="utf-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#142b23">
 
     <title>La primera navidad con mi princesa</title>
 
-    <link rel="stylesheet" href="./style.css?v=10">
+    <link rel="stylesheet" href="./style.css?v=12">
 </head>
 
 <body>
 
-    <!-- NIEVE ANIMADA -->
     <div id="snow" aria-hidden="true"></div>
 
-    <!-- MÚSICA -->
     <audio id="audio" loop preload="auto"></audio>
 
-    <button id="music"
-            class="music"
-            hidden
-            aria-label="Reproducir o pausar música">
-        ♫
-    </button>
+    <button id="music" class="music" hidden
+        aria-label="Reproducir o pausar música">♫</button>
 
     <main>
 
-        <!-- PANTALLA DE BIENVENIDA -->
+        <!-- BIENVENIDA -->
+
         <section id="welcome">
 
             <div class="seal">♡</div>
@@ -49,7 +40,8 @@
 
         </section>
 
-        <!-- PANTALLA DE REGALOS -->
+        <!-- REGALOS -->
+
         <section id="room" hidden>
 
             <p class="eyebrow">
@@ -60,37 +52,28 @@
 
             <p id="progress" aria-live="polite"></p>
 
-            <!-- ÁRBOL DE NAVIDAD -->
             <div class="tree" aria-hidden="true">
 
                 <svg viewBox="0 0 260 260">
 
-                    <!-- ESTRELLA -->
                     <path
                         d="M130 10l5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1z"
-                        fill="#e5c584"
-                    />
+                        fill="#e5c584"/>
 
-                    <!-- ÁRBOL -->
                     <path
                         d="M130 42L65 126H95L43 183H78L20 235H240L182 183H217L165 126H195Z"
-                        fill="#315b45"
-                    />
+                        fill="#315b45"/>
 
                     <path
                         d="M130 42L130 235H240L182 183H217L165 126H195Z"
-                        fill="#254b39"
-                    />
+                        fill="#254b39"/>
 
-                    <!-- GUIRNALDAS -->
                     <path
                         d="M82 105Q130 140 180 105M60 170Q130 207 200 170M40 220Q130 245 220 220"
                         fill="none"
                         stroke="#d9b875"
-                        stroke-width="2"
-                    />
+                        stroke-width="2"/>
 
-                    <!-- LUCES -->
                     <g fill="#f8d58a">
                         <circle cx="98" cy="113" r="4"/>
                         <circle cx="155" cy="125" r="4"/>
@@ -105,7 +88,6 @@
 
             </div>
 
-            <!-- REGALOS GENERADOS DESDE SCRIPT.JS -->
             <div id="gifts"></div>
 
             <button id="finish" hidden>
@@ -114,7 +96,8 @@
 
         </section>
 
-        <!-- MENSAJE FINAL -->
+        <!-- MENSAJE FINAL CON FOTOGRAFÍA -->
+
         <section id="ending" hidden>
 
             <div class="seal">♡</div>
@@ -122,6 +105,11 @@
             <h1>Feliz Navidad, mi todo</h1>
 
             <p id="last"></p>
+
+            <img
+                id="fotoFinal"
+                src="./foto-final.jpg"
+                alt="Nuestro recuerdo">
 
             <button id="again">
                 Volver a comenzar
@@ -131,7 +119,8 @@
 
     </main>
 
-    <!-- VENTANA PARA ABRIR REGALOS -->
+    <!-- APERTURA DE REGALOS -->
+
     <dialog id="modal">
 
         <button id="close" aria-label="Cerrar regalo">
@@ -140,10 +129,8 @@
 
         <p class="eyebrow" id="step"></p>
 
-        <!-- ENVOLTORIO DEL REGALO -->
-        <button id="package"
-                class="package"
-                aria-label="Desenvolver regalo">
+        <button id="package" class="package"
+            aria-label="Desenvolver regalo">
 
             <span class="lid"></span>
 
@@ -153,7 +140,6 @@
 
         </button>
 
-        <!-- CARTA PERSONALIZADA -->
         <div id="letter" hidden>
 
             <h2 id="giftTitle"></h2>
@@ -168,12 +154,10 @@
 
     </dialog>
 
-    <!-- CARGAR LOS MENSAJES PERSONALIZADOS -->
-    <script src="./textos.js?v=10"></script>
+    <script src="./textos.js?v=12"></script>
 
-    <!-- CARGAR LAS ANIMACIONES Y LA MÚSICA -->
-    <script src="./script.js?v=10"></script>
+    <script src="./script.js?v=12"></script>
 
 </body>
-
 </html>
+
