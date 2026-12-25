@@ -7,7 +7,7 @@ let unlocked = 0,
 
 const audio = $('audio');
 
-audio.src = "music/Nothing's Gonna Hurt You Baby - Cigarettes After Sex.mp3";
+audio.src = "./Nothing's Gonna Hurt You Baby - Cigarettes After Sex.mp3";
 audio.loop = true;
 audio.volume = 0.7;
 
